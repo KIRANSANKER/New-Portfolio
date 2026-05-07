@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiransanker | Portfolio</title>
+  <meta name="description"
+    content="FullStacke Developer.  Building modern, responsive, and interactive web interfaces." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome CDN (replaces @fortawesome packages) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="logo">
+      <h1><span>K</span>iransanker</h1>
+    </div>
+
+    <ul class="links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#serv">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <ul class="icons">
+      <li><a href="https://github.com/KIRANSANKER" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+            class="fab fa-github"></i></a></li>
+      <li><a href="https://www.linkedin.com/in/kiran-sanker/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+      <li><a href="https://www.instagram.com/_kiran_ks_?igsh=dWZtbHJld2xiaDRj" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+    </ul>
+
+    <!-- Mobile hamburger -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#hero" class="mob-link">Home</a>
+    <a href="#about" class="mob-link">About</a>
+    <a href="#project" class="mob-link">Project</a>
+    <a href="#serv" class="mob-link">Services</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <!-- Canvas particle background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Animated gradient orbs -->
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name"> <span>Kiransanker</span></h1>
+      <p class="hero-role">
+        <span class="typed" id="typed"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-sub"> Software Developer </p>
+
+      <div class="buttn">
+        <a href="#contact" class="btn-primary">Contact</a>
+        <a href="#about" class="btn-outline">Who I'm</a>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="title">
+      <h2>About Me</h2>
+    </div>
+
+    <div class="content">
+      <!-- Flip Card -->
+      <div class="photo-card" id="photoCard" onclick="flipCard(this)" title="Click to flip">
+        <div class="photo-inner">
+          <div class="photo-front">
+            <div class="photo-placeholder front-ph">
+              <!-- <i class="fas fa-user-circle"></i> -->
+              <img src="images/image3.jpg" class="my-photo">
+              <!-- <p>Front Photo</p> -->
+            </div>
+          </div>
+          <div class="photo-back">
+            <img src="images/image1.png" class="my-photo">
+            <div class="photo-placeholder back-ph">
+              <!-- <i class="fas fa-laptop-code"></i> -->
+              <!-- <p>Back Photo</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-about reveal">
+        <p>
+          Hi, I'm Kiransanker, a passionate Full Stack Developer with strong knowledge in Java and
+          modern web technologies. I enjoy building responsive and user-friendly web applications
+          with clean UI and efficient backend functionality. I have experience working with Java,
+          Spring Boot, MySQL, JSP, HTML, CSS, and JavaScript. I’m always learning new tools and
+          improving my skills to create high-quality digital solutions. My goal is to grow as a
+          software developer and contribute to real-world projects with impactful results.
+        </p>
+        <a href="#contact" class="cta-btn">Let's Work Together</a>
+      </div>
+    </div>
+
+    <!-- Skills Slider -->
+    <div class="skills-section">
+      <div class="skills-slider">
+        <div class="skills-track" id="skillsTrack">
+          <div class="skill-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+          <div class="skill-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+          <div class="skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+          <div class="skill-item"><i class="fa-sharp fa-solid fa-leaf"></i></i><span>SpringBoot</span></div>
+          <div class="skill-item"><i class="fab fa-java"></i><span>Java</span></div>
+          <div class="skill-item"><i class="fas fa-database"></i><span>MySQL</span></div>
+          <!-- <div class="skill-item"><i class="fab fa-php"></i><span>PHP</span></div> -->
+          <!-- <div class="skill-item"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+          <div class="skill-item"><i class="fas fa-server"></i><span>Express</span></div>
+          <div class="skill-item"><i class="fas fa-leaf"></i><span>MongoDB</span></div> -->
+          <div class="skill-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+          <div class="skill-item"><i class="fab fa-github"></i><span>GitHub</span></div>
+          <!-- <div class="skill-item"><i class="fab fa-figma"></i><span>Figma</span></div>
+          <div class="skill-item"><i class="fas fa-gamepad"></i><span>Unity</span></div>
+          <div class="skill-item"><i class="fas fa-wind"></i><span>Tailwind</span></div>
+          <div class="skill-item"><i class="fas fa-fire"></i><span>Firebase</span></div> -->
+          <!-- Duplicate for infinite loop -->
+          <div class="skill-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+          <div class="skill-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+          <div class="skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+          <div class="skill-item"><i class="fa-sharp fa-solid fa-leaf"></i><span>Springboot</span></div>
+          <div class="skill-item"><i class="fab fa-java"></i><span>Java</span></div>
+          <div class="skill-item"><i class="fas fa-database"></i><span>MySQL</span></div>
+          <!-- <div class="skill-item"><i class="fab fa-php"></i><span>PHP</span></div>
+          <div class="skill-item"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+          <div class="skill-item"><i class="fas fa-server"></i><span>Express</span></div>
+          <div class="skill-item"><i class="fas fa-leaf"></i><span>MongoDB</span></div> -->
+          <div class="skill-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+          <div class="skill-item"><i class="fab fa-github"></i><span>GitHub</span></div>
+          <!-- <div class="skill-item"><i class="fab fa-figma"></i><span>Figma</span></div>
+          <div class="skill-item"><i class="fas fa-gamepad"></i><span>Unity</span></div>
+          <div class="skill-item"><i class="fas fa-wind"></i><span>Tailwind</span></div>
+          <div class="skill-item"><i class="fas fa-fire"></i><span>Firebase</span></div> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="project reveal" id="project">
+    <div class="title">
+      <h2>Projects</h2>
+    </div>
+
+    <div class="projects-container">
+
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder"><i class="fas fa-store"></i></div>
+        </div>
+        <h3>Educational Management System</h3>
+        <p>A task management app built with Java Spring Boot and database support.</p>
+        <div class="skills-tags">
+          <a href="#">Java</a><a href="#">Spring Boot</a><a href="#">REST API</a><a href="#">JSP</a> <a
+            href="#">Bootstrap</a><a href="#">MySQL</a>
+        </div>
+        <div class="btns">
+          <a href=https://github.com/KIRANSANKER/Educational-Management-System class="btn" target="_blank"><i
+              class="fab fa-github"></i> GitHub</a>
+          <!-- <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder"><i class="fas fa-briefcase"></i></div>
+        </div>
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio to showcase my design and coding projects.</p>
+        <div class="skills-tags">
+          <a href="#">HTML</a><a href="#">CSS</a><a href="#">Javascript</a>
+        </div>
+        <div class="btns">
+          <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>
+          <!-- <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder"><i class="fas fa-cloud-sun"></i></div>
+        </div>
+        <h3>FootballTracker App</h3>
+        <p>Responsive app showing real-time weather data using API integration.</p>
+        <div class="skills-tags">
+          <a href="#">HTML</a><a href="#">CSS</a><a href="#">API</a>
+        </div>
+        <div class="btns">
+          <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>
+          <!-- <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
+        </div>
+      </div>
+
+      <!-- <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder"><i class="fas fa-blog"></i></div>
+        </div>
+        <h3>Blog Website</h3>
+        <p>Clean and simple blogging platform with markdown support.</p>
+        <div class="skills-tags">
+          <a href="#">HTML</a><a href="#">Tailwind</a><a href="#">JavaScript</a>
+        </div>
+        <div class="btns">
+          <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>
+          <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder"><i class="fas fa-gamepad"></i></div>
+        </div>
+        <h3>Game Landing Page</h3>
+        <p>Landing page for a game with animations and parallax effects.</p>
+        <div class="skills-tags">
+          <a href="#">HTML</a><a href="#">CSS</a><a href="#">GSAP</a>
+        </div>
+        <div class="btns">
+          <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>
+          <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-img-wrap">
+          <div class="project-img-placeholder"><i class="fas fa-tasks"></i></div>
+        </div>
+        <h3>Task Manager</h3>
+        <p>Task tracking web app with CRUD features and clean UI.</p>
+        <div class="skills-tags">
+          <a href="#">HTML</a><a href="#">CSS</a><a href="#">JS</a>
+        </div>
+        <div class="btns">
+          <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>
+          <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+
+    </div> -->
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services reveal" id="serv">
+    <div class="title">
+      <h2>Services</h2>
+    </div>
+
+    <div class="services-container">
+
+      <div class="service-card reveal">
+        <div class="service-icon-wrap"><i class="fas fa-code service-icon"></i></div>
+        <h3>Frontend Development</h3>
+        <p> I build responsive and interactive websites using HTML, CSS, JavaScript, Bootstrap, and modern UI techniques
+          with smooth animations and mobile-friendly design.
+        </p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon-wrap">
+          <i class="fas fa-server service-icon"></i>
+        </div>
+
+        <h3>Java Full Stack Development</h3>
+        <p>Developing scalable web applications using Java, Spring Boot, JSP, REST APIs, and MySQL with efficient
+          backend integration and secure database management.
+        </p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon-wrap"><i class="fas fa-futbol service-icon"></i></div>
+        <h3>Football Tracker App</h3>
+        <p> Creating modern football tracking platforms with tournament management, match analytics, player statistics,
+          and smooth responsive user experiences.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact reveal" id="contact">
+    <div class="title">
+      <h2>Contact Me</h2>
+    </div>
+
+    <div class="contact-container">
+
+      <div class="contact-info reveal">
+        <h3>Get In Touch</h3>
+        <p>If you want to work together or have any question, feel free to contact me.</p>
+
+        <div class="info-item">
+          <i class="fas fa-envelope contact-icon"></i>
+          <span>kiransanker1102@gmail.com</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-phone contact-icon"></i>
+          <span>+91 8110098290</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt contact-icon"></i>
+          <span>India</span>
+        </div>
+        
+      </div>
+      <form class="contact-form reveal" name="submit-to-google-sheet" id="contactForm">
+        <input type="text" name="Name" placeholder="Your Name" required />
+        <input type="email" name="Email" placeholder="Your Email" required />
+        <textarea id="messageInput" name="Message" placeholder="Your Message" rows="6" required></textarea>
+        <button type="submit" id="submitBtn">Send Message <i class="fas fa-paper-plane"></i></button>
+        <p class="form-success" id="formSuccess"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>© 2026 Kiransanker</p>
+      <div class="social-icons">
+        <a href="https://github.com/KIRANSANKER" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+            class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/kiran-sanker/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/_kiran_ks_?igsh=dWZtbHJld2xiaDRj" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
